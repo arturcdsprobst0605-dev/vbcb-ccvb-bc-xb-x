@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "veinminerlite",
+  "version": "${version}",
+  "name": "Veinminer Lite",
+  "description": "Quebra veios de minério e troncos inteiros de uma vez. Só precisa estar no servidor (ou no jogo, em mundo local). Sem bibliotecas extras.",
+  "authors": ["Escrito com Claude, inspirado em Veinminer de SGTSambam (código novo)"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.veinminerlite.VeinMinerLite"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
